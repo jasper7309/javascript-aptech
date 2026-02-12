@@ -1,0 +1,95 @@
+ASSIGNMENT 1: ALGORITHMS, PSEUDOCODE,
+AND FLOWCHARTS
+PART A
+Question 1: Simple Interest Calculator
+Algorithm:
+1. Start
+2. Input principal amount
+3. Input rate of interest
+4. Input time
+5. Calculate simple interest = (principal × rate × time) / 100
+6. Display simple interest
+7. Stop
+Pseudocode:
+START
+    INPUT principal
+    INPUT rate
+    INPUT time
+    simpleInterest = (principal * rate * time) / 100
+    PRINT simpleInterest
+STOP
+Flowchart:
+Start → Input P → Input R → Input T → Calculate SI → Display SI → Stop
+Question 2: Temperature Converter
+Algorithm:
+1. Start
+2. Input temperature in Celsius
+3. Calculate Fahrenheit = (Celsius × 9/5) + 32
+4. Display Fahrenheit
+5. Stop
+Pseudocode:
+START
+    INPUT celsius
+    fahrenheit = (celsius * 9/5) + 32
+    PRINT fahrenheit
+STOP
+Flowchart:
+Start → Input Celsius → Calculate F → Display F → Stop
+Question 3: Area and Perimeter of Rectangle
+Algorithm:
+1. Start
+2. Input length
+3. Input width
+4. Calculate area = length × width
+5. Calculate perimeter = 2 × (length + width)
+6. Display area
+7. Display perimeter
+8. Stop
+Pseudocode:
+START
+    INPUT length
+    INPUT width
+    area = length * width
+    perimeter = 2 * (length + width)
+    PRINT area
+    PRINT perimeter
+STOP
+Flowchart:
+Start → Input L → Input W → Calculate Area → Calculate Perimeter → Display Results → Stop
+PART B
+Question 4: Even or Odd
+Algorithm:
+1. Start
+2. Input number
+3. If number mod 2 equals 0, display “Even”
+4. Otherwise, display “Odd”
+5. Stop
+Pseudocode:
+START
+    INPUT number
+    IF number MOD 2 = 0 THEN
+        PRINT "Even"
+    ELSE
+        PRINT "Odd"
+    ENDIF
+STOP
+Flowchart:
+Start → Input N → Is N MOD 2 = 0? → Yes: Even / No: Odd → Stop
+Question 5: Pass or Fail
+Algorithm:
+1. Start
+2. Input student mark
+3. If mark ≥ 50, display “Pass”
+4. Otherwise, display “Fail”
+5. Stop
+Pseudocode:
+START
+    INPUT mark
+    IF mark >= 50 THEN
+        PRINT "Pass"
+    ELSE
+        PRINT "Fail"
+    ENDIF
+STOP
+Flowchart:
+Start → Input Mark → Is Mark ≥ 50? → Yes: Pass / No: Fail → Stop
